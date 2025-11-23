@@ -1,0 +1,294 @@
+[
+    {
+    "nome": "Vue.js",
+    "descricao": "Um framework progressivo para construir interfaces de usuário, focado na facilidade de uso e integração incremental.",
+    "data_criacao": "2014",
+    "link": "https://vuejs.org/",
+    "tags": [
+      "framework",
+      "frontend",
+      "reatividade",
+      "javascript-ecosystem"
+    ]
+  },
+  {
+    "nome": "Angular",
+    "descricao": "Um framework de desenvolvimento de aplicações frontend de código aberto, mantido pelo Google, ideal para aplicações de larga escala (SPA).",
+    "data_criacao": "2016",
+    "link": "https://angular.io/",
+    "tags": [
+      "framework",
+      "frontend",
+      "spa",
+      "google"
+    ]
+  },
+  {
+    "nome": "Node.js",
+    "descricao": "Um ambiente de execução (runtime) de código aberto e multiplataforma que permite executar código do lado do servidor.",
+    "data_criacao": "2009",
+    "link": "https://nodejs.org/",
+    "tags": [
+      "runtime",
+      "backend",
+      "servidor",
+      "assincrono"
+    ]
+  },
+  {
+    "nome": "MongoDB",
+    "descricao": "Um banco de dados NoSQL orientado a documentos de código aberto, desenhado para escalabilidade e desenvolvimento ágil.",
+    "data_criacao": "2009",
+    "link": "https://www.mongodb.com/",
+    "tags": [
+      "banco de dados",
+      "nosql",
+      "documentos",
+      "persistência"
+    ]
+  },
+  {
+    "nome": "PostgreSQL",
+    "descricao": "Um poderoso sistema de gerenciamento de banco de dados relacional (SQL) de código aberto, focado em extensibilidade e conformidade com padrões.",
+    "data_criacao": "1996",
+    "link": "https://www.postgresql.org/",
+    "tags": [
+      "banco de dados",
+      "sql",
+      "relacional",
+      "oltp"
+    ]
+  },
+  {
+    "nome": "Docker",
+    "descricao": "Uma plataforma para desenvolver, enviar e executar aplicações dentro de contêineres, facilitando a portabilidade e a padronização de ambientes.",
+    "data_criacao": "2013",
+    "link": "https://www.docker.com/",
+    "tags": [
+      "containerização",
+      "ferramenta",
+      "devops",
+      "virtualização"
+    ]
+  },
+  {
+    "nome": "Kubernetes",
+    "descricao": "Um sistema de código aberto para automatizar a implantação, escalonamento e gerenciamento de aplicações em contêineres.",
+    "data_criacao": "2014",
+    "link": "https://kubernetes.io/",
+    "tags": [
+      "orquestração",
+      "devops",
+      "nuvem",
+      "google",
+      "containers"
+    ]
+  },
+  {
+    "nome": "Terraform",
+    "descricao": "Uma ferramenta de Infraestrutura como Código (IaC) que permite provisionar e gerenciar recursos de infraestrutura de forma declarativa.",
+    "data_criacao": "2014",
+    "link": "https://www.terraform.io/",
+    "tags": [
+      "iac",
+      "devops",
+      "cloud",
+      "provisionamento"
+    ]
+  },
+  {
+    "nome": "AWS Lambda",
+    "descricao": "Um serviço de computação serverless da Amazon Web Services (AWS) que executa código em resposta a eventos sem gerenciar servidores.",
+    "data_criacao": "2014",
+    "link": "https://aws.amazon.com/lambda/",
+    "tags": [
+      "serverless",
+      "cloud computing",
+      "funções",
+      "backend",
+      "aws"
+    ]
+  },
+  {
+    "nome": "Svelte",
+    "descricao": "Um framework/compilador frontend que transforma componentes reativos em código Vanilla durante o build, resultando em menor sobrecarga.",
+    "data": "2016",
+    "link": "https://svelte.dev/",
+    "tags": [
+      "framework",
+      "frontend",
+      "compilador",
+      "ui"
+    ]
+  },
+  {
+    "nome": "Django",
+    "descricao": "Um framework de desenvolvimento web de alto nível, limpo e pragmático, que incentiva o desenvolvimento rápido e design limpo.",
+    "data_criacao": "2005",
+    "link": "https://www.djangoproject.com/",
+    "tags": [
+      "framework",
+      "backend",
+      "web",
+      "orm"
+    ]
+  },
+  {
+    "nome": "Spring Boot",
+    "descricao": "Um framework para facilitar a criação de aplicações Spring autossuficientes e prontas para produção com configuração mínima.",
+    "data_criacao": "2014",
+    "link": "https://spring.io/projects/spring-boot",
+    "tags": [
+      "framework",
+      "microserviços",
+      "backend",
+      "enterprise"
+    ]
+  },
+  {
+    "nome": ".NET",
+    "descricao": "Um framework de desenvolvimento unificado e de código aberto, usado para construir aplicações web, móveis, desktop e IoT.",
+    "data_criacao": "2016",
+    "link": "https://dotnet.microsoft.com/",
+    "tags": [
+      "plataforma",
+      "framework",
+      "microsoft",
+      "backend"
+    ]
+  },
+  {
+    "nome": "GraphQL",
+    "descricao": "Uma linguagem de consulta de dados para APIs e um runtime para cumprir essas consultas, permitindo que o cliente solicite exatamente os dados necessários.",
+    "data_criacao": "2012",
+    "link": "https://graphql.org/",
+    "tags": [
+      "api",
+      "query language",
+      "protocolo",
+      "backend",
+      "facebook"
+    ]
+  },
+  {
+    "nome": "Apache Kafka",
+    "descricao": "Uma plataforma distribuída de streaming de eventos capaz de lidar com trilhões de eventos por dia, usada para pipelines de dados de alta performance.",
+    "data_criacao": "2011",
+    "link": "https://kafka.apache.org/",
+    "tags": [
+      "streaming",
+      "mensageria",
+      "big data",
+      "infraestrutura"
+    ]
+  },
+  {
+    "nome": "Redis",
+    "descricao": "Um banco de dados em memória, de código aberto, usado como cache, message broker e armazenamento de dados de baixa latência.",
+    "data_criacao": "2009",
+    "link": "https://redis.io/",
+    "tags": [
+      "banco de dados",
+      "nosql",
+      "cache",
+      "in-memory"
+    ]
+  },
+  {
+    "nome": "Next.js",
+    "descricao": "Um framework React full-stack que permite renderização do lado do servidor (SSR) e geração de sites estáticos (SSG) para aplicações de produção.",
+    "data_criacao": "2016",
+    "link": "https://nextjs.org/",
+    "tags": [
+      "framework",
+      "frontend",
+      "backend",
+      "ssr",
+      "vercel"
+    ]
+  },
+  {
+    "nome": "NestJS",
+    "descricao": "Um framework para construir aplicações server-side escaláveis e eficientes, baseado em Node.js e seguindo padrões de design como MVC e Injeção de Dependência.",
+    "data_criacao": "2017",
+    "link": "https://nestjs.com/",
+    "tags": [
+      "framework",
+      "backend",
+      "node.js",
+      "arquitetura"
+    ]
+  },
+  {
+    "nome": "Jenkins",
+    "descricao": "Um servidor de automação de código aberto para orquestrar toda a pipeline de CI/CD, desde a compilação até a implantação.",
+    "data_criacao": "2011",
+    "link": "https://www.jenkins.io/",
+    "tags": [
+      "ci/cd",
+      "devops",
+      "automação",
+      "ferramenta"
+    ]
+  },
+  {
+    "nome": "GitLab CI",
+    "descricao": "Uma ferramenta de Continuous Integration e Continuous Delivery integrada diretamente ao GitLab, permitindo a execução de pipelines de forma eficiente.",
+    "data_criacao": "2014",
+    "link": "https://docs.gitlab.com/ee/ci/",
+    "tags": [
+      "ci/cd",
+      "devops",
+      "ferramenta",
+      "automação"
+    ]
+  },
+  {
+    "nome": "Prometheus",
+    "descricao": "Um sistema de monitoramento e alerta de código aberto construído para o ambiente de contêineres e microserviços, com um modelo de dados multi-dimensional.",
+    "data_criacao": "2012",
+    "link": "https://prometheus.io/",
+    "tags": [
+      "monitoramento",
+      "observabilidade",
+      "devops",
+      "alerta"
+    ]
+  },
+  {
+    "nome": "Grafana",
+    "descricao": "Uma plataforma de código aberto para análise e visualização de dados, permitindo a criação de dashboards a partir de várias fontes de dados.",
+    "data_criacao": "2014",
+    "link": "https://grafana.com/",
+    "tags": [
+      "visualização",
+      "observabilidade",
+      "dashboards",
+      "analytics"
+    ]
+  },
+  {
+    "nome": "WebAssembly (Wasm)",
+    "descricao": "Um formato de instrução binária de baixo nível projetado como um alvo de compilação portátil para linguagens de alto nível, executável em navegadores.",
+    "data_criacao": "2017",
+    "link": "https://webassembly.org/",
+    "tags": [
+      "padrão",
+      "runtime",
+      "performance",
+      "web"
+    ]
+  },
+  {
+    "nome": "Scrum",
+    "descricao": "Uma metodologia ágil popular para gerenciamento de projetos e desenvolvimento de software, baseada em iterações curtas (Sprints).",
+    "data_criacao": "1995",
+    "link": "https://www.scrum.org/",
+    "tags": [
+      "metodologia",
+      "ágil",
+      "gerenciamento",
+      "software"
+    ]
+  }
+]
